@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WanderLite Travel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="logo">WanderLite Adventure</div>
+    <div class="nav-links">
+      <a href="#destinations">Destinations</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#videos">Videos</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-content">
+      <p class="hero-badge">Explore • Relax • Discover</p>
+
+      <h1 class="hero-title">
+        Plan your next
+        <span class="typed">Adventure</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Discover amazing places with beautiful animations and inspiring journeys.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn primary" href="#destinations">See Destinations</a>
+        <a class="btn ghost" href="#gallery">View Gallery</a>
+      </div>
+    </div>
+
+    <div class="hero-media">
+      <!-- Background image (optional) -->
+      <div class="glow-card">
+        <h3>Today’s Tip</h3>
+        <p>Pack light, travel smart ✨</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- DESTINATIONS -->
+  <section id="destinations" class="section">
+    <h2 class="section-title">Popular Destinations</h2>
+    <p class="section-desc">Scroll to see smooth animations.</p>
+
+    <div class="cards">
+      <article class="card reveal">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfXLgAaWCHK_o9uF_QcxHsCCFHOjQ-G_W_Ng&s" alt="Beach" />
+        <h3>Sunny Beaches</h3>
+        <p>Feel the breeze and relax on golden sands.</p>
+      </article>
+
+      <article class="card reveal">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsch1ARekxZQm9eq4JrZHFiMAKdwWXWVSZyQ&s" alt="Mountains" />
+        <h3>Mountain Trails</h3>
+        <p>Fresh air, stunning views, unforgettable hikes.</p>
+      </article>
+
+      <article class="card reveal">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdWibsKq0APDcVZMzY-kHuM30_Bsgz7vINVg&s" alt="City" />
+        <h3>City Adventures</h3>
+        <p>Food, culture, and bright night lights.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="section gallery">
+    <h2 class="section-title">Photo Gallery</h2>
+    <div class="grid">
+      <img class="zoom reveal" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYAf9IFcbqZjfKxk3xznceI6gZnc6NpKIGIg&s" alt="Gallery 1">
+      <img class="zoom reveal" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQwnfWKMKVHXTp-anS1ZBMl9F1GLl1HRwGOw&s" alt="Gallery 2">
+      <img class="zoom reveal" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7EvqIsuS9sFC71lFy-0_WoNvSNYUV0wQASA&s" alt="Gallery 3">
+      <img class="zoom reveal" src="https://cdn.prod.website-files.com/63949d509fe8af79dd5c0917/643e6bb363475a3c9758c04c_Burj%20Khalifa%20in%20Dubai.jpg" alt="Gallery 4">
+    </div>
+  </section>
+
+  <!-- VIDEOS -->
+  <section id="videos" class="section">
+    <h2 class="section-title">Travel Videos</h2>
+    <p class="section-desc">Tap a card to play your video.</p>
+
+    <div class="video-wrap">
+
+  <button class="video-card reveal" data-video="video1.mp4">
+    <div class="video-card-inner">
+      <h3>Coastal Escape</h3>
+      <p>Click to play</p>
+    </div>
+  </button>
+
+  <button class="video-card reveal" data-video="sunrise-video.mp4">
+    <div class="video-card-inner">
+      <h3>Mountain Sunrise</h3>
+      <p>Click to play</p>
+    </div>
+  </button>
+
+</div>
+
+    <div id="player" class="player hidden">
+      <video id="videoEl" controls autoplay></video>
+      <button id="closePlayer" class="btn ghost">Close</button>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <h2 class="section-title">Contact Us</h2>
+    <form class="form" onsubmit="event.preventDefault(); alert('Thanks! We will reply soon.');">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Message" required></textarea>
+      <button class="btn primary" type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> WanderLite Travel With Balkrishna.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
